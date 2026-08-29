@@ -39,7 +39,7 @@ Expense-Tracker/
 
 ## Preview
 
-[image]
+![Expense Tracker Preview](expense-tracker-preview.png)
 
 ## Author
 
